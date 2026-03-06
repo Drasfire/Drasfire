@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I don't really know anything, but I decided to make a tg bot with an AI assistant, and I'm looking for information on this topic.
 <!--
 **Drasfire/Drasfire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
